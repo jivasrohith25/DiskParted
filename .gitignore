@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+dist/
+publish/
+*.user
+*.suo
+
+# Visual Studio
+.vs/
+Backup/
+UpgradeLog*.htm
+_UpgradeReport_Files/
+
+# Test artifacts
+TestResults/
+*.vhd
+*.vhdx
